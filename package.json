@@ -1,0 +1,52 @@
+{
+  "name": "n8n-nodes-sayod111",
+  "version": "0.1.0",
+  "description": "Official Sayod 111 Commercial Intelligence Radar node for n8n (Shopify/Klaviyo, SaaS Trust Center & DMARC, SEC RIAs, Biotech/FDA, SEC Form D, Federal Recompetes)",
+  "keywords": [
+    "n8n-community-node-package",
+    "sayod111",
+    "b2b-data",
+    "enrichment",
+    "shopify",
+    "sec-ria",
+    "cybersecurity"
+  ],
+  "license": "MIT",
+  "homepage": "https://sayod111-radar.pages.dev/",
+  "author": {
+    "name": "Sayed Ali (Sayod 111)",
+    "email": "sayod111publishing@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sayod111/n8n-nodes-sayod111.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sayod111/n8n-nodes-sayod111/issues"
+  },
+  "main": "dist/nodes/Sayod111/Sayod111.node.js",
+  "scripts": {
+    "build": "tsc && shx cp nodes/Sayod111/sayod111.svg dist/nodes/Sayod111/sayod111.svg",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/Sayod111Api.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Sayod111/Sayod111.node.js"
+    ]
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "n8n-workflow": "*",
+    "typescript": "^5.6.0",
+    "@types/node": "^20.11.0",
+    "shx": "^0.4.0"
+  }
+}
