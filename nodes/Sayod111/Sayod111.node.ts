@@ -25,6 +25,12 @@ export class Sayod111 implements INodeType {
 				noDataExpression: true,
 				options: [
 					{
+						name: 'Feed Freshness',
+						value: 'freshness',
+						action: 'Read feed update timestamps',
+						routing: { request: { method: 'GET', url: '/v1/freshness' } },
+					},
+					{
 						name: 'Live Domain Audit (Shopify / Trust / DMARC)',
 						value: 'liveAudit',
 						action: 'Audit a domain live',

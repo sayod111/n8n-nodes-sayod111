@@ -9,3 +9,10 @@ Official zero-dependency n8n community node for **Sayod 111 Commercial Intellige
 
 ## Credentials
 Create a **Sayod 111 Radar API** credential using your `dp_live_...` API key from https://sayod111.com/#pricing.
+
+## Public resources
+
+- [SAYOD 111](https://sayod111.com/)
+- [Data room and sample exports](https://sayod111.com/data-room)
+- [Three-domain batch audit](https://sayod111.com/batch-audit)
+- [Remote MCP endpoint](https://mcp.sayod111.com/mcp)
