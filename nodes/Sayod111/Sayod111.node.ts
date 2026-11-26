@@ -14,7 +14,7 @@ export class Sayod111 implements INodeType {
 		outputs: ['main'] as INodeTypeDescription['outputs'],
 		credentials: [{ name: 'sayod111Api', required: true }],
 		requestDefaults: {
-			baseURL: 'https://sayod111-radar-api.sayodyalawi.workers.dev',
+			baseURL: 'https://api.sayod111.com',
 			headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
 		},
 		properties: [

@@ -3,7 +3,7 @@ import type { IAuthenticateGeneric, ICredentialTestRequest, ICredentialType, INo
 export class Sayod111Api implements ICredentialType {
 	name = 'sayod111Api';
 	displayName = 'Sayod 111 Radar API';
-	documentationUrl = 'https://sayod111-radar.pages.dev/docs.html';
+	documentationUrl = 'https://sayod111.com/docs.html';
 	properties: INodeProperties[] = [
 		{
 			displayName: 'API Key (dp_live_...)',
@@ -12,7 +12,7 @@ export class Sayod111Api implements ICredentialType {
 			typeOptions: { password: true },
 			default: '',
 			required: true,
-			description: 'Obtain your API key from https://sayod111-radar.pages.dev/#pricing',
+			description: 'Obtain your API key from https://sayod111.com/#pricing',
 		},
 	];
 	authenticate: IAuthenticateGeneric = {
@@ -25,7 +25,7 @@ export class Sayod111Api implements ICredentialType {
 	};
 	test: ICredentialTestRequest = {
 		request: {
-			baseURL: 'https://sayod111-radar-api.sayodyalawi.workers.dev',
+			baseURL: 'https://api.sayod111.com',
 			url: '/v1/me',
 			method: 'GET',
 		},
