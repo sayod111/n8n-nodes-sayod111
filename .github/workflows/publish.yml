@@ -1,4 +1,4 @@
-name: Publish npm package
+name: Stage npm package for maintainer approval
 on:
   workflow_dispatch:
 permissions:
@@ -19,6 +19,9 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build && npm run lint && npm test
       - run: npm pack --dry-run
-      - run: npm publish --access public --provenance
+      - name: Install staging-capable npm
+        run: npm install --global npm@11.19.0
+      - name: Stage the public package with provenance
+        run: npm stage publish --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
